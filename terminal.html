@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Terminal Portfolio</title>
+    <meta name="description" content="Web developer portfolio.">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="body-wrapper">
+        <header>
+            <h1 style="text-align: center; margin-bottom: 64px;">{{ Github Termina Portfolio }}</h1>
+        </header>
+
+        <div class="term-window">
+            <div class="term-window__header">
+                <div class="term-window__dots">
+                    <span class="term-window__dot term-window__dot--red"></span>
+                    <span class="term-window__dot term-window__dot--yellow"></span>
+                    <span class="term-window__dot term-window__dot--green"></span>
+                </div>
+                <span class="term-window__title">github@atomjoy: ~/about</span>
+            </div>
+
+            <div class="term-window__body">
+                <div class="prompt" style="cursor: text">
+                    <span style="white-space: nowrap"><span class="prompt__user term-divider">github</span><span class="prompt__at">@</span><span class="prompt__host">atomjoy</span></span>
+                    <span class="prompt__path">:~/about$</span>
+                    <span class="prompt__symbol"></span>
+                    <span class="prompt__command">whoami</span>
+                </div>
+
+                <div class="output">
+                    <span class="output__line term-text-bright term-title">
+                        {{ $t('Welcome') }} {{ $t("How's your day going?") }}
+                    </span>
+                    <span class="output__line term-text"> # I'am Atomjoy </span>
+                    <span class="output__line term-text">
+                        # Web Developer specializing in Laravel & Vue
+                    </span>
+                    <span class="output__line term-text-dim">
+                        # Freelancing nights & weekends
+                    </span>
+                    <span class="output__line term-text-dim"># Poland</span>
+                </div>
+
+                <div class="prompt" style="margin-top: 2rem; cursor: text">
+                    <span style="white-space: nowrap"><span class="prompt__user">github</span><span class="prompt__at">@</span><span class="prompt__host">atomjoy</span></span>
+                    <span class="prompt__path">:~/about$</span>
+                    <span class="prompt__symbol"></span>
+                    <span class="prompt__command">cat ./skills.txt</span>
+                </div>
+
+                <div class="output output--indented">
+                    <span class="output__line term-text-bright term-title">
+                        # Skills
+                    </span>
+
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> HTML, CSS
+                    </span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> PHP, Laravel</span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> JavaScript, Vue3,
+                        Inertia
+                    </span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> Development &
+                        Architecture
+                    </span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> Responsive &
+                        Accessible Design
+                    </span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> SEO & Media Marketing
+                    </span>
+                    <span class="output__line">
+                        <span class="term-text-amber">→</span> 3D Modeling,
+                        Rendering & ArchViz
+                    </span>
+                </div>
+
+                <div class="prompt" style="margin-top: 2rem; cursor: text">
+                    <span style="white-space: nowrap"><span class="prompt__user">github</span><span class="prompt__at">@</span><span class="prompt__host">atomjoy</span></span>
+                    <span class="prompt__path">:~/about$</span>
+                    <span class="prompt__symbol"></span>
+                    <span class="prompt__command">cat ./links.txt</span>
+                </div>
+
+                <div class="output output--indented">
+                    <span class="output__line term-text-bright term-title">
+                        # For project inquiries
+                    </span>
+                    <span class="output__line mb-2">
+                        <span class="term-text-accent">SOCIAL →</span> Github profil
+                        <a href="https://github.com/atomjoy" class="term-text-link" target="_blank" rel="nooppener">Atomjoy</a>
+                    </span>
+                    <span class="output__line mb-2">
+                        <span class="term-text-accent">PROJECTS →</span> Available
+                        through email
+                        <a href="mailto:example.com" class="term-text-link">example.com</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-card__header">
+                <span class="project-card__title-path">
+                    <span class="term-text-dolar">$</span> cat
+                    ./global-network/README.md
+                </span>
+            </div>
+            <div class="project-card__body">
+                <div class="project-card__image-container">
+                    <img src="owl.webp" alt="Project image" class="project-card__image" loading="lazy" />
+                    <div class="project-card__image-scanlines"></div>
+                </div>
+                <h3 class="project-card__title">Global Network</h3>
+                <p class="project-card__description">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi
+                    molestiae quae iusto veniam illum sed consequatur, nostrum
+                    laborum sapiente provident voluptatem at fugiat, incidunt a
+                    perferendis et aspernatur, id corporis?
+                </p>
+                <div class="project-card__tags">
+                    <span class="project-card__tag">Client: Global Network</span>
+                    <span class="project-card__tag">Role: Developer</span>
+                    <span class="project-card__tag">Agency: Cocos</span>
+                </div>
+                <a href="https://example.com" target="_blank" rel="noopener" class="project-card__link">
+                    <span>→ ./open --url</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>All right reserved 2026r.</p>
+        <div class="terminal-page crt-monitor-effect"></div>
+    </footer>
+</body>
+
+</html>
